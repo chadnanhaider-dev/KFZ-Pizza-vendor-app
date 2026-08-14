@@ -1,0 +1,21 @@
+name: kfz_vendor
+description: "KFZ Pizza Marts Vendor Manager Web Application"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  supabase_flutter: ^2.5.4
+  provider: ^6.1.2
+  google_fonts: ^8.2.1
+  devlencia_pizza_marts:
+    path: ../../
+
+flutter:
+  uses-material-design: true
+  assets:
+    - ../../assets/images/kfz_logo.png
